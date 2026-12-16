@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #E8F77A;
+  background: #0B1D19;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #0B1D19;
+  color: #E8F77A;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #E8F77A;
+  color: #0B1D19;
+}
+
+.container-width {
+  width: min(1440px, calc(100% - 64px));
+  margin-inline: auto;
+}
+
+.section-padding {
+  padding-block: 110px;
+}
+
+.gold-line {
+  width: 55px;
+  height: 1px;
+  background: #E8F77A;
+}
+
+.image-hover img {
+  transition: transform 900ms cubic-bezier(.2,.7,.2,1);
+}
+
+.image-hover:hover img {
+  transform: scale(1.06);
+}
+
+@media (max-width: 768px) {
+  .container-width {
+    width: min(100% - 36px, 600px);
+  }
+
+  .section-padding {
+    padding-block: 72px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
